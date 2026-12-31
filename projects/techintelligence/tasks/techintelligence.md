@@ -5,6 +5,10 @@ Project: techintelligence
 Created: 2026-12-31
 Updated: 2026-12-31
 
+## Workspace
+
+The canonical project is [projects/techintelligence](https://github.com/bcxwork/bot/tree/main/projects/techintelligence) in `bcxwork/bot`. Read the source register and prior results here, and write all new public-safe results to this project’s `results/` directory. Do not use a private repository as the task workspace.
+
 ## Objective
 
 Collect and synthesize the week's most consequential technical news in AI, infrastructure and startup ideas.
