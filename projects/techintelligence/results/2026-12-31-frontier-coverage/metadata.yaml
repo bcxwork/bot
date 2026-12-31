@@ -1,0 +1,5 @@
+project: techintelligence
+task: techintelligence
+run_id: 2026-12-31-frontier-coverage
+status: complete
+coverage: "Targeted source-register correction, not a full weekly scan"
