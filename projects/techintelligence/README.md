@@ -21,6 +21,8 @@ Start with the [watch register](context/special-interests.md) for AI robotics, a
 
 ## Results
 
+- [Agent quality engineering deep dive, 2027-01-01](results/2027-01-01-agent-quality-engineering/result.md)
+
 - [Robot perception, reasoning and action deep dive, 2027-01-01](results/2027-01-01-techintelligence-robot-perception-reasoning-action/result.md)
 
 - [Special interests baseline, 2027-01-01](results/2027-01-01-techintelligence-special-interests/result.md)

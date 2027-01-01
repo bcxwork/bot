@@ -24,3 +24,5 @@ Tech Intelligence remains the broad weekly sweep. These focused watches go deepe
 - [Robot perception, reasoning and action](../deep-dives/2027-01-01-robot-perception-reasoning-action/task.md), 1 January 2027.
 
 - [Claude certification topics](../deep-dives/2027-01-01-claude-certification/task.md), 1 January 2027.
+
+- [Agent quality engineering](../deep-dives/2027-01-01-agent-quality-engineering/task.md), 1 January 2027.

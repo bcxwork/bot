@@ -1,0 +1,6 @@
+project: techintelligence
+task: agent-quality-engineering
+run_id: 2027-01-01-agent-quality-engineering
+created_date: 2027-01-01
+status: complete
+coverage: "Public role description, primary vendor documentation and research; no live model runs"

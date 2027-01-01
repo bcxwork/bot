@@ -1,0 +1,131 @@
+{
+  "takeaway": "Measure the whole agent system, not just the model. Verify outcomes and permissions first; use calibrated judges and production feedback to drive controlled improvements.",
+  "explorers": [
+    {
+      "kicker": "01 / Quality architecture",
+      "title": "Follow one task through the quality loop",
+      "intro": "Select each stage to see its inputs and evidence.",
+      "items": [
+        {
+          "label": "Contract",
+          "icon": "sense",
+          "description": "Define the intended result, permitted actions, approval requirements and failure cases.",
+          "input": "Task, tenant configuration, permissions",
+          "output": "Versioned acceptance criteria"
+        },
+        {
+          "label": "Trace",
+          "icon": "state",
+          "description": "Record scoped tool events, version IDs, state changes and receipts. Redact sensitive data.",
+          "input": "Agent execution",
+          "output": "Auditable, tenant-isolated trace"
+        },
+        {
+          "label": "Grade",
+          "icon": "reason",
+          "description": "Verify state and authorization with code; use calibrated judges or experts for semantic quality.",
+          "input": "Trace and final state",
+          "output": "Dimension scores and failure labels"
+        },
+        {
+          "label": "Improve",
+          "icon": "act",
+          "description": "Fix the responsible layer: routing, retrieval, tool contract, prompt or model. Compare against a frozen baseline.",
+          "input": "Failure clusters and held-out tasks",
+          "output": "Candidate change and paired results"
+        },
+        {
+          "label": "Release",
+          "icon": "loop",
+          "description": "Gate critical risks, canary safely, monitor drift and roll back if necessary. Add verified failures to the test set.",
+          "input": "Candidate and release criteria",
+          "output": "Measured rollout or rollback"
+        }
+      ]
+    },
+    {
+      "kicker": "02 / Worked example",
+      "title": "Verify a Jira update",
+      "intro": "Illustrative workflow, not a description of a vendor implementation.",
+      "items": [
+        {
+          "label": "Select",
+          "icon": "sense",
+          "description": "Resolve the authorized issue among similar targets. Ask if the target is ambiguous.",
+          "input": "Two candidate issues",
+          "output": "Authorized target"
+        },
+        {
+          "label": "Approve",
+          "icon": "state",
+          "description": "Check approval and scoped permissions before writing; the tool layer enforces authorization.",
+          "input": "Target and proposed fields",
+          "output": "Permitted write or escalation"
+        },
+        {
+          "label": "Write",
+          "icon": "act",
+          "description": "Use an idempotency key, then reconcile state if a timeout occurs.",
+          "input": "Approved update",
+          "output": "Verified state and receipt"
+        },
+        {
+          "label": "Check",
+          "icon": "loop",
+          "description": "Verify only intended fields changed and the final claim matches the receipt.",
+          "input": "Before/after state and trace",
+          "output": "Outcome and honest response"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "kicker": "03 / Grading choices",
+      "title": "Use the right evaluator",
+      "intro": "Choose the cheapest trustworthy method for each question.",
+      "items": [
+        {
+          "label": "Code checks",
+          "description": "Best for state, permissions, duplicates and schemas. Cannot alone judge usefulness."
+        },
+        {
+          "label": "Heuristics",
+          "description": "Flag loops, timeouts and unnecessary steps. Treat unusual valid paths carefully."
+        },
+        {
+          "label": "Model judge",
+          "description": "Assess evidence and usefulness with a narrow rubric. Calibrate on independent human labels."
+        },
+        {
+          "label": "Human review",
+          "description": "Resolve ambiguous or high-impact cases and audit a random sample."
+        }
+      ]
+    },
+    {
+      "kicker": "04 / Open problems",
+      "title": "Where the research remains hard",
+      "items": [
+        {
+          "label": "Rare harm",
+          "description": "Zero observed incidents does not prove safety; report sample size and uncertainty."
+        },
+        {
+          "label": "Judge bias",
+          "description": "Model judges can be sensitive to answer order and length. Test for disagreement and false negatives.",
+          "url": "https://arxiv.org/abs/2406.07791"
+        },
+        {
+          "label": "Unattended work",
+          "description": "Without user feedback, verify state and sample outputs; test retries, permissions and recovery."
+        },
+        {
+          "label": "OpenAI evidence",
+          "description": "The Dots system card describes safety evaluations; the exact production improvement pipeline is not fully disclosed.",
+          "url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/introduction"
+        }
+      ]
+    }
+  ]
+}
