@@ -10,6 +10,7 @@ Use this index as the entry point for the weekly collection. Each register descr
 | [Research institutes](research-institutes.md) | Other institutional research publications |
 | [AI researcher blogs](researcher-blogs.md) | Personal notes, research portfolios and self-described lab affiliations |
 | [Technical blogs](technical-blogs.md) | Independent practitioner writing on systems, ML and engineering |
+| [Curated AI news](curated-ai-news.md) | Editorial and community roundups for discovery, not official lab claims |
 | [Hacker News](hacker-news.md) | Discovery of discussions and projects; verify against original sources |
 
 ## Collection policy

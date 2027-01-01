@@ -12,6 +12,7 @@ These are individual authors' pages, not employer statements. Prioritise first-p
 | Jan Leike | https://aligned.substack.com/ | Alignment and oversight. https://jan.leike.name/ describes earlier OpenAI and Anthropic leadership and a new Anthropic project. |
 | Jason Wei | https://www.jasonwei.net/blog/ | Reasoning, research practice and scaling. Bio describes prior OpenAI and Meta work; do not assume a current employer. |
 | Neel Nanda | https://www.neelnanda.io/blog | Mechanistic interpretability and research practice. Bio says he left Google DeepMind in December 2026. |
+| Sebastian Raschka | https://magazine.sebastianraschka.com/ | *Ahead of AI*: authored LLM research analysis and technical explanations. Check dated articles and linked papers; some content is paid. |
 | Lilian Weng | https://lilianweng.github.io/posts/ | Detailed ML and agent research notes. Use as an authored technical archive; verify affiliation separately if relevant. |
 
 ## Research portfolios and curated writing
