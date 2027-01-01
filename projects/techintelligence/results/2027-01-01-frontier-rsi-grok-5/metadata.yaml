@@ -1,0 +1,6 @@
+project: techintelligence
+task: frontier-rsi-grok-5
+run_id: 2027-01-01-frontier-rsi-grok-5
+created_date: 2027-01-01
+status: complete
+coverage: "Live v1.2 dashboard, public task code, version-specific audit and Artificial Analysis evaluations; no GPU reruns"

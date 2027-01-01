@@ -1,0 +1,101 @@
+{
+  "takeaway": "FrontierRSI measures bounded AI research tasks, not recursive takeoff. Grok 5 leads its v1.2 composite narrowly; a separate Artificial Analysis index finds it strong but not the overall leader.",
+  "explorers": [
+    {
+      "kicker": "01 / Benchmark design",
+      "title": "Follow a research task",
+      "intro": "Select a stage to see why a raw result becomes a score.",
+      "items": [
+        {
+          "label": "Task",
+          "icon": "sense",
+          "description": "An agent receives an open-ended goal, a fixed environment and a hardware/time budget.",
+          "input": "Instruction and starter code",
+          "output": "Candidate implementation"
+        },
+        {
+          "label": "Experiment",
+          "icon": "state",
+          "description": "The agent tries changes and measures development results. It must obey correctness and resource constraints.",
+          "input": "Candidate and development data",
+          "output": "Measured development result"
+        },
+        {
+          "label": "Validate",
+          "icon": "reason",
+          "description": "A separate grader checks held-out outcomes and validity. Published tests cannot remain held out forever.",
+          "input": "Final submission",
+          "output": "Raw loss, latency, throughput or success"
+        },
+        {
+          "label": "Score",
+          "icon": "act",
+          "description": "Map raw performance to a frozen reference and cutoff, clip to 0–150, and zero invalid submissions.",
+          "input": "Raw metric and reference",
+          "output": "Calibrated points"
+        },
+        {
+          "label": "Aggregate",
+          "icon": "loop",
+          "description": "Average four trials per task and weight the 24 tasks equally. Different harnesses and costs remain confounders.",
+          "input": "Trial scores",
+          "output": "Composite leaderboard score"
+        }
+      ]
+    },
+    {
+      "kicker": "02 / RSI concepts",
+      "title": "What counts as self-improvement?",
+      "intro": "The categories describe relationships, not proof of a compounding loop.",
+      "items": [
+        {
+          "label": "L1",
+          "icon": "sense",
+          "description": "An AI improves a different kind of AI, such as a chess system.",
+          "output": "General AI engineering"
+        },
+        {
+          "label": "L2",
+          "icon": "state",
+          "description": "An LLM agent improves another LLM or its training and serving.",
+          "output": "Improvement to an LLM system"
+        },
+        {
+          "label": "L3",
+          "icon": "loop",
+          "description": "An agent improves infrastructure shared with models like itself. Actual repeated self-training is not demonstrated.",
+          "output": "Potential feedback path"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "kicker": "03 / Independent evidence",
+      "title": "Read the score in context",
+      "intro": "These are different evaluations, not interchangeable rankings.",
+      "items": [
+        {
+          "label": "FrontierRSI v1.2",
+          "description": "Grok 5: 83.44; GPT-6.3 Astra: 80.41. Relative points out of 150, not success rates.",
+          "url": "https://frontier-rsi.org/"
+        },
+        {
+          "label": "AA Intelligence Index",
+          "description": "Grok 5 max: 60; GPT-6.3 Astra max: 61; Claude Opus 5.6 max with fallback: 65. Different effort policies.",
+          "url": "https://artificialanalysis.ai/articles/grok-5"
+        },
+        {
+          "label": "DeepRSI",
+          "description": "Separate 48-hour evaluation; its listed models do not include Grok 5.",
+          "url": "https://artificialanalysis.ai/evaluations/deeprsi"
+        },
+        {
+          "label": "Audit boundary",
+          "description": "Open Benchmark Review audited v1.1 and v1.01, not v1.2.",
+          "url": "https://openbenchmarkreview.org/benchmarks/frontierrsi.html"
+        }
+      ]
+    }
+  ]
+}

@@ -26,3 +26,5 @@ Tech Intelligence remains the broad weekly sweep. These focused watches go deepe
 - [Claude certification topics](../deep-dives/2027-01-01-claude-certification/task.md), 1 January 2027.
 
 - [Agent quality engineering](../deep-dives/2027-01-01-agent-quality-engineering/task.md), 1 January 2027.
+
+- [FrontierRSI and Grok 5](../deep-dives/2027-01-01-frontier-rsi-grok-5/task.md), 1 January 2027.
