@@ -1,0 +1,6 @@
+project: techintelligence
+task: techintelligence
+run_id: 2027-01-01-techintelligence-special-interests
+created_date: 2027-01-01
+status: partial
+coverage: "Three special-interest baselines; selected public primary sources, no hands-on benchmarks"

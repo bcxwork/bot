@@ -4,6 +4,7 @@ Use this index as the entry point for the weekly collection. Each register descr
 
 | Register | What belongs here |
 | --- | --- |
+| [Special interests](special-interests.md) | Focused ongoing watches and one-off research routing |
 | [China AI landscape](china-ai-landscape.md) | China-focused labs, companies, startups, research and infrastructure |
 | [Frontier labs](frontier-labs.md) | Official frontier AI lab research, news and model publications |
 | [Engineering blogs](engineering-blogs.md) | Company engineering case studies and implementation write-ups |

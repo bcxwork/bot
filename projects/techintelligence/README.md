@@ -15,7 +15,13 @@ Deliver a weekly, high-signal technical briefing on AI, infrastructure and start
 
 Start with the [source index](context/sources.md) for the separate lab, engineering, documentation, researcher and discovery registers.
 
+## Special interests
+
+Start with the [watch register](context/special-interests.md) for AI robotics, always-on assistants and open-source agent platforms. One-off investigations go under [deep-dives](deep-dives/README.md).
+
 ## Results
+
+- [Special interests baseline, 2027-01-01](results/2027-01-01-techintelligence-special-interests/result.md)
 
 - [China AI landscape and hot topics, 2027-01-01](results/2027-01-01-china-ai-landscape/result.md)
 
