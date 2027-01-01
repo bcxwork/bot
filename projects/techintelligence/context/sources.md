@@ -9,6 +9,7 @@ Use this index as the entry point for the weekly collection. Each register descr
 | [Frontier labs](frontier-labs.md) | Official frontier AI lab research, news and model publications |
 | [Engineering blogs](engineering-blogs.md) | Company engineering case studies and implementation write-ups |
 | [Platform documentation](platform-docs.md) | Dated cloud and open-source releases, architecture guides and design proposals |
+| [Independent benchmarks](benchmarks.md) | Model evaluations, inference speed and cost; verify methodology and comparable settings |
 | [Research institutes](research-institutes.md) | Other institutional research publications |
 | [AI researcher blogs](researcher-blogs.md) | Personal notes, research portfolios and self-described lab affiliations |
 | [Technical blogs](technical-blogs.md) | Independent practitioner writing on systems, ML and engineering |
