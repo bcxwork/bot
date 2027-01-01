@@ -24,8 +24,13 @@ Collect and synthesize the week's most consequential technical news in AI, infra
 7. Extract 2–3 business hypotheses from the evidence. Specify buyer, problem, proposed offer, existing alternatives or uncertainties, and a low-cost validation step. Do not present hypotheses as proven demand.
 8. Compare against prior results, deduplicate, and give 1–3 recommended actions. If the week is quiet, report fewer strong items rather than padding.
 9. Save an immutable result and metadata together under `results/YYYY-MM-DD-techintelligence/` using the UTC date. Use a new suffix if the run ID already exists. Verify the destination repository is writable and review all output for public suitability before committing. If publishing fails, report the blocker in the briefing.
-10. Send a short briefing with the report link in the requesting conversation. Do not publish confidential information or contact anyone externally.
+10. Make the report visual-first: lead with a concise takeaway, use an optional
+    visual.json alongside result.md for useful interactive diagrams, comparisons
+    or expandable cards. Prefer a few meaningful visuals over walls of text.
+    Preserve sources and caveats in the full Markdown report. See web/README.md.
+11. Send a short briefing with the report link in the requesting conversation. Do not publish confidential information or contact anyone externally.
 
 ## Schedule
 
 Weekly, via the configured scheduler.
+

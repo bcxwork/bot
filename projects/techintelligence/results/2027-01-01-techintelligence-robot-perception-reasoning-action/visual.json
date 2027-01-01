@@ -1,0 +1,178 @@
+{
+  "takeaway": "A robot is a closed loop, not an LLM driving motors. Vision and language can guide goals or actions; geometry, controllers and independent safety systems still matter.",
+  "explorers": [
+    {
+      "kicker": "01 / System map",
+      "title": "Follow the perception-to-action loop",
+      "intro": "Select a stage to see what enters and leaves it. After verification, the robot observes again.",
+      "items": [
+        {
+          "label": "Sense",
+          "icon": "sense",
+          "description": "Time-align camera, depth, joint and contact readings. Calibrate coordinate frames before combining measurements.",
+          "input": "Images, depth, encoders, force",
+          "output": "Timestamped sensor observations"
+        },
+        {
+          "label": "Estimate",
+          "icon": "state",
+          "description": "Build geometry and robot state; a vision-language model can also identify relevant objects. A verbal location is not a calibrated 3D pose.",
+          "input": "Aligned observations and calibration",
+          "output": "Pose, map, semantic features and uncertainty"
+        },
+        {
+          "label": "Reason",
+          "icon": "reason",
+          "description": "Select a feasible skill or use a trained vision-language-action policy to predict a short action sequence. Check preconditions rather than trusting a verbal plan.",
+          "input": "Instruction, scene state, available skills",
+          "output": "Subgoal or bounded action chunk"
+        },
+        {
+          "label": "Act",
+          "icon": "act",
+          "description": "Validate the proposed motion. A controller tracks permitted targets using feedback; independent protective systems remain responsible for safety.",
+          "input": "Validated trajectory or action targets",
+          "output": "Physical movement and controller status"
+        },
+        {
+          "label": "Verify",
+          "icon": "loop",
+          "description": "Check the physical outcome with fresh observations. Replan, ask for help or stop if the result is not verified. Then return to sensing.",
+          "input": "New sensor and gripper readings",
+          "output": "Verified outcome or recovery decision"
+        }
+      ]
+    },
+    {
+      "kicker": "02 / Architecture choices",
+      "title": "Three ways to turn a goal into motion",
+      "intro": "These are alternatives, not a maturity ranking. Select each to compare the interface.",
+      "items": [
+        {
+          "label": "Classical",
+          "icon": "state",
+          "description": "Detection and calibrated geometry feed a motion planner. No language model is required; useful when objects and tasks are constrained.",
+          "input": "Object pose and robot state",
+          "output": "Planned trajectory"
+        },
+        {
+          "label": "Skill planner",
+          "icon": "reason",
+          "description": "A language model selects from existing skills. Feasibility checks reject unavailable or unsuitable actions. SayCan illustrates this separation.",
+          "input": "Goal plus skill descriptions",
+          "output": "A checked skill call"
+        },
+        {
+          "label": "VLA policy",
+          "icon": "act",
+          "description": "A trained vision-language-action model predicts action tokens or continuous chunks. Hardware-specific action mapping and closed-loop testing still matter.",
+          "input": "Images, instruction and robot state",
+          "output": "Encoded or continuous action chunk"
+        }
+      ]
+    }
+  ],
+  "reliability_demo": true,
+  "cards": [
+    {
+      "kicker": "03 / NVIDIA stack",
+      "title": "Where Isaac ROS fits",
+      "intro": "Open a component to see its role. ROS integration is not itself a language model or safety certification.",
+      "items": [
+        {
+          "label": "Visual SLAM",
+          "description": "Estimates camera motion and maps the environment for localization.",
+          "url": "https://nvidia-isaac-ros.github.io/repositories_and_packages/isaac_ros_visual_slam/index.html"
+        },
+        {
+          "label": "nvBlox",
+          "description": "Builds a 3D scene representation from depth data for downstream planning.",
+          "url": "https://nvidia-isaac-ros.github.io/repositories_and_packages/isaac_ros_nvblox/index.html"
+        },
+        {
+          "label": "FoundationPose",
+          "description": "Estimates and tracks object pose under the package's input assumptions.",
+          "url": "https://nvidia-isaac-ros.github.io/repositories_and_packages/isaac_ros_pose_estimation/index.html"
+        },
+        {
+          "label": "cuMotion",
+          "description": "Accelerates motion planning. Collision checks are not an independently certified safety function.",
+          "url": "https://nvidia-isaac-ros.github.io/repositories_and_packages/isaac_ros_cumotion/index.html"
+        },
+        {
+          "label": "GR00T",
+          "description": "Provides a learned VLA policy and tooling for supported embodiments; check data, hardware and weight terms.",
+          "url": "https://github.com/NVIDIA/Isaac-GR00T"
+        },
+        {
+          "label": "Isaac Sim / Lab",
+          "description": "Simulation and policy training tools help test ideas; real-world transfer still needs validation.",
+          "url": "https://developer.nvidia.com/isaac/lab"
+        }
+      ]
+    },
+    {
+      "kicker": "04 / Open problems",
+      "title": "What is still unsolved?",
+      "intro": "Expand a risk to see why it matters.",
+      "items": [
+        {
+          "label": "Grounding & uncertainty",
+          "description": "Occlusion, reflective surfaces and stale frames can make a confident description geometrically wrong."
+        },
+        {
+          "label": "New environments",
+          "description": "A new robot, camera viewpoint or task can require adaptation and new demonstrations."
+        },
+        {
+          "label": "Contact & slip",
+          "description": "Fine manipulation needs fast feedback and often force or tactile sensing."
+        },
+        {
+          "label": "Long-horizon failures",
+          "description": "Small errors compound. Measure end-to-end outcomes and interventions, not just isolated step accuracy."
+        },
+        {
+          "label": "Safety & latency",
+          "description": "Keep independent protective controls and bounded timeouts outside the learned policy."
+        },
+        {
+          "label": "Data & economics",
+          "description": "Demonstrations and maintenance cost time. Track cost per successful task, not only demo quality."
+        }
+      ]
+    },
+    {
+      "kicker": "05 / Read the evidence",
+      "title": "Primary sources to explore",
+      "intro": "The report compares different setups, not a common leaderboard.",
+      "items": [
+        {
+          "label": "SayCan · skill grounding",
+          "description": "Language scores combined with affordance estimates.",
+          "url": "https://arxiv.org/abs/2204.01691"
+        },
+        {
+          "label": "RT-2 · action tokens",
+          "description": "Vision-language models fine-tuned to output encoded actions.",
+          "url": "https://arxiv.org/abs/2307.15818"
+        },
+        {
+          "label": "π0 · continuous actions",
+          "description": "Flow matching for continuous robot action generation.",
+          "url": "https://arxiv.org/abs/2410.24164"
+        },
+        {
+          "label": "Isaac ROS · system example",
+          "description": "Versioned pick-and-place walkthrough; its assumptions matter.",
+          "url": "https://nvidia-isaac-ros.github.io/v/release-3.2/reference_workflows/isaac_manipulator/tutorials/tutorial_pick_and_place.html"
+        },
+        {
+          "label": "Gemini Robotics 2",
+          "description": "Vendor-described embodied reasoning and VLA approaches.",
+          "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/"
+        }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,7 @@ from urllib.parse import quote, urlsplit, urlunsplit
 
 import bleach
 import markdown
+from visuals import load_visual, render_visual
 from markdown.extensions.toc import slugify_unicode
 
 REPOSITORY = "https://github.com/bcxwork/bot"
@@ -55,6 +56,7 @@ class Report:
     status: str
     body: str
     summary: str
+    visual: dict | None = None
 
     @property
     def output(self) -> str:
@@ -86,7 +88,7 @@ def discover(root: Path) -> list[Report]:
         metadata = meta.read_text(encoding="utf-8") if meta.exists() else ""
         status = re.search(r"^status:\s*['\"]?([a-zA-Z_-]+)", metadata, re.M)
         reports.append(Report(rel, parts[1], parts[3], title, safe_date(parts[3]),
-                              status[1] if status else "unmarked", body, summary_of(body)))
+                              status[1] if status else "unmarked", body, summary_of(body), load_visual(path)))
     return sorted(reports, key=lambda r: (r.day, r.run, r.project), reverse=True)
 
 
@@ -119,8 +121,10 @@ def render_markdown(report: Report, destinations: dict[str, str]) -> tuple[str, 
     return rewrite_links(clean, report, destinations), toc
 
 
-def shell(title: str, root: str, body: str, script: bool = False) -> str:
+def shell(title: str, root: str, body: str, script: bool = False, visual: bool = False) -> str:
     js = f'<script defer src="{root}library.js"></script>' if script else ""
+    if visual:
+        js += f'<script defer src="{root}visual.js"></script>'
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -169,22 +173,24 @@ def report_page(r: Report, reports: list[Report], destinations: dict[str, str]) 
             other = peers[idx]
             href = posixpath.relpath(other.output, posixpath.dirname(r.output))
             links.append(f'<a href="{esc(href)}"><small>{caption}</small>{esc(other.title)}</a>')
+    reader = f'<div class="reader-grid"><article class="prose">{content}</article><aside class="toc" aria-label="On this page"><b>On this page</b>{toc}</aside></div>'
+    if r.visual:
+        reader = render_visual(r.visual) + f'<details class="full-report"><summary>Read the full research report and sources</summary>{reader}</details>'
     body = f"""<main id="main" class="wrap reader">
 <nav class="crumb" aria-label="Breadcrumb"><a href="../../../index.html">Archive</a> <span>/</span>
 <a href="../../../index.html?project={esc(r.project)}">{esc(label(r.project))}</a></nav>
 <div class="reader-head"><div class="card-meta"><span class="pill">{esc(label(r.project))}</span><time>{esc(r.day or "Undated")}</time></div>
 <h1>{esc(r.title)}</h1><a class="source" href="{REPOSITORY}/blob/main/{quote(r.source, safe="/")}">View Markdown source ↗</a></div>
-<div class="reader-grid"><article class="prose">{content}</article>
-<aside class="toc" aria-label="On this page"><b>On this page</b>{toc}</aside></div>
+{reader}
 <nav class="related" aria-label="More reports">{''.join(links)}</nav></main>"""
-    return shell(r.title, "../../../", body)
+    return shell(r.title, "../../../", body, visual=bool(r.visual))
 
 
 def build(root: Path, out: Path) -> int:
     reports = discover(root)
     out.mkdir(parents=True, exist_ok=True)
     assets = Path(__file__).resolve().parent
-    for name in ("style.css", "library.js"):
+    for name in ("style.css", "library.js", "visual.js"):
         (out / name).write_text((assets / name).read_text(encoding="utf-8"), encoding="utf-8")
     (out / "index.html").write_text(index_page(reports), encoding="utf-8")
     destinations = {r.source: r.output for r in reports}
@@ -202,3 +208,4 @@ if __name__ == "__main__":
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     print(f"Built {build(args.root.resolve(), args.out.resolve())} reports")
+
