@@ -1,0 +1,6 @@
+project: techintelligence
+task: techintelligence
+run_id: 2027-01-01-techintelligence-source-expansion
+created_at: 2027-01-01T00:15:52Z
+status: partial
+coverage: "Expanded source scan; selected primary articles and bounded HN sample"

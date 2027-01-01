@@ -56,7 +56,7 @@ Scan the latest index entries for the sources below on each run. Follow relevant
 | Dropbox Engineering | https://dropbox.tech/ | Storage, infrastructure and developer productivity |
 | Spotify Engineering | https://engineering.atspotify.com/ | Platform engineering and data infrastructure |
 | Datadog Engineering | https://www.datadoghq.com/blog/engineering/ | Observability, reliability and security |
-| AWS Architecture | https://aws.amazon.com/blogs/architecture/ and https://aws.amazon.com/blogs/compute/ | Architecture patterns, cloud compute and operations |
+| AWS Architecture and Operations | https://aws.amazon.com/blogs/architecture/ and https://aws.amazon.com/blogs/compute/ and https://aws.amazon.com/blogs/mt/ and https://aws.amazon.com/blogs/machine-learning/ | Architecture patterns, cloud compute, operations and AI implementation guides |
 | Google Cloud | https://cloud.google.com/blog/products/ai-machine-learning and https://docs.cloud.google.com/release-notes | Cloud AI, infrastructure and dated product changes |
 | Azure | https://azure.microsoft.com/en-us/updates/ | Dated product changes; validate architecture guidance against https://learn.microsoft.com/en-us/azure/architecture/ |
 | Kubernetes | https://kubernetes.io/blog/ and https://kubernetes.io/releases/ | Releases and technical changes; use https://github.com/kubernetes/enhancements for design proposals |
