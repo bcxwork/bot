@@ -18,3 +18,7 @@ Tech Intelligence remains the broad weekly sweep. These focused watches go deepe
 - Keep the China lens where relevant alongside global sources; verify local availability and licensing independently.
 
 [Initial baseline](../results/2027-01-01-techintelligence-special-interests/result.md)
+
+## Completed deep dives
+
+- [Robot perception, reasoning and action](../deep-dives/2027-01-01-robot-perception-reasoning-action/task.md), 1 January 2027.

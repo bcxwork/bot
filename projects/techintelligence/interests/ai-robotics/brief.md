@@ -17,6 +17,10 @@ Track embodied AI: perception, vision-language-action policies, world models, si
 
 ## Primary sources
 
+- [NVIDIA Isaac ROS](https://developer.nvidia.com/isaac/ros) and [policy-gated factory reference](https://github.com/NVIDIA-AI-IOT/Policy-Gated-Factory-Robot-Orchestrator-Reference) for perception-to-action integration
+- [Gemini Robotics 2](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/) for embodied reasoning and VLA claims
+- [Unitree UnifoLM-WLA](https://github.com/unitreerobotics/unifolm-wla) for China-side model and embodiment support
+
 - [Physical Intelligence research](https://www.pi.website/blog/pi1) and [openpi](https://github.com/Physical-Intelligence/openpi)
 - [Google DeepMind Robotics](https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/) and [Open X-Embodiment](https://github.com/google-deepmind/open_x_embodiment)
 - [NVIDIA Isaac GR00T](https://github.com/NVIDIA/Isaac-GR00T) and [technical workflow](https://developer.nvidia.com/blog/develop-humanoid-robot-policies-end-to-end-with-nvidia-isaac-gr00t/)
@@ -28,3 +32,5 @@ Track embodied AI: perception, vision-language-action policies, world models, si
 Highlight new real-robot results with task definitions and intervention data, reproducible model or dataset releases, or verified deployment evidence. Flag demo-only claims and missing baselines. Do not infer production reliability from a video.
 
 [Baseline findings](../../results/2027-01-01-techintelligence-special-interests/result.md#ai-robotics)
+
+[Perception-to-action deep dive](../../results/2027-01-01-techintelligence-robot-perception-reasoning-action/result.md)

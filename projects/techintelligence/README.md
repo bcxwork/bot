@@ -21,6 +21,8 @@ Start with the [watch register](context/special-interests.md) for AI robotics, a
 
 ## Results
 
+- [Robot perception, reasoning and action deep dive, 2027-01-01](results/2027-01-01-techintelligence-robot-perception-reasoning-action/result.md)
+
 - [Special interests baseline, 2027-01-01](results/2027-01-01-techintelligence-special-interests/result.md)
 
 - [China AI landscape and hot topics, 2027-01-01](results/2027-01-01-china-ai-landscape/result.md)

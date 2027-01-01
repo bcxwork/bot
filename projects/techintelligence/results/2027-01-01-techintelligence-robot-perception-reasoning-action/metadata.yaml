@@ -1,0 +1,6 @@
+project: techintelligence
+task: robot-perception-reasoning-action
+run_id: 2027-01-01-techintelligence-robot-perception-reasoning-action
+created_date: 2027-01-01
+status: complete
+coverage: "Selected primary papers and NVIDIA/ROS documentation; no hands-on robot or simulator tests"
