@@ -17,6 +17,8 @@ Start with the [source index](context/sources.md) for the separate lab, engineer
 
 ## Results
 
+- [China AI landscape and hot topics, 2027-01-01](results/2027-01-01-china-ai-landscape/result.md)
+
 - [Expanded collection, 2027-01-01](results/2027-01-01-techintelligence-source-expansion/result.md)
 - [Baseline, 2026-12-31](results/2026-12-31-techintelligence/result.md)
 

@@ -4,6 +4,7 @@ Use this index as the entry point for the weekly collection. Each register descr
 
 | Register | What belongs here |
 | --- | --- |
+| [China AI landscape](china-ai-landscape.md) | China-focused labs, companies, startups, research and infrastructure |
 | [Frontier labs](frontier-labs.md) | Official frontier AI lab research, news and model publications |
 | [Engineering blogs](engineering-blogs.md) | Company engineering case studies and implementation write-ups |
 | [Platform documentation](platform-docs.md) | Dated cloud and open-source releases, architecture guides and design proposals |
