@@ -1,0 +1,6 @@
+project: techintelligence
+task: benchmark-evidence-audit
+run_id: 2027-01-01-benchmark-evidence-audit
+created_date: 2027-01-01
+status: complete
+coverage: "All 18 chart rows, evaluation design, scoring, source transparency and contamination risks; no model reruns"

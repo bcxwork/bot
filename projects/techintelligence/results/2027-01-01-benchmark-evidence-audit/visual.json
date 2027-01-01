@@ -1,0 +1,58 @@
+{
+  "takeaway": "A benchmark score is evidence about a specific task and setup, not proof of general ability. Check provenance, scoring and held-out transfer.",
+  "explorers": [
+    {
+      "kicker": "Evaluation pipeline",
+      "title": "How a score is produced",
+      "items": [
+        {
+          "label": "Define",
+          "icon": "sense",
+          "description": "Freeze task set, model snapshot, tools and budget.",
+          "output": "Comparable test configuration"
+        },
+        {
+          "label": "Run",
+          "icon": "act",
+          "description": "Collect outputs and tool traces under stated conditions.",
+          "output": "Attempts and artifacts"
+        },
+        {
+          "label": "Grade",
+          "icon": "state",
+          "description": "Use tests, reference answers, expert rubrics or pairwise judges.",
+          "output": "Task-level grades"
+        },
+        {
+          "label": "Audit",
+          "icon": "loop",
+          "description": "Check uncertainty, coverage and generalization on fresh tasks.",
+          "output": "Evidence with limits"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "Three different trust questions",
+      "items": [
+        {
+          "label": "Task quality",
+          "description": "Does the task represent the real job, and is the reference correct?"
+        },
+        {
+          "label": "Independence",
+          "description": "Who built, ran and graded it? Can another team reproduce it?"
+        },
+        {
+          "label": "Contamination",
+          "description": "Were exact tasks or solutions exposed during training or tuning?"
+        },
+        {
+          "label": "Transfer",
+          "description": "Does improvement persist on new, private tasks?"
+        }
+      ]
+    }
+  ]
+}

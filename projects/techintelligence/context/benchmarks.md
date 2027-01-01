@@ -13,3 +13,5 @@ Check for material changes since the last successful weekly scan. Record the mod
 ## Methodology deep dive
 
 [How AA benchmarks are designed and interpreted](../results/2027-01-01-artificial-analysis-benchmarks/result.md) explains the v5.1.1 components, scoring and limitations.
+
+[Benchmark evidence audit](../results/2027-01-01-benchmark-evidence-audit/result.md) covers all 18 rows of the Grok 5 launch comparison, including scoring and contamination risks.
