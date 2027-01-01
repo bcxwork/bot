@@ -1,0 +1,81 @@
+{
+  "takeaway": "AA's index is a weighted summary of nine different evaluations, not a percentage of work completed. Choose the tests closest to your use case and validate them in your own environment.",
+  "explorers": [
+    {
+      "kicker": "Evaluation pipeline",
+      "title": "Follow a score from task to index",
+      "intro": "Select each stage to see what can change the result.",
+      "items": [
+        {
+          "label": "Task",
+          "icon": "sense",
+          "description": "A question, document, repo change or simulated business workflow defines the test.",
+          "input": "Prompt and source material",
+          "output": "Evaluation task"
+        },
+        {
+          "label": "Agent",
+          "icon": "reason",
+          "description": "The model responds directly or uses a harness, tools and a turn budget.",
+          "input": "Task and environment",
+          "output": "Answer or artifacts"
+        },
+        {
+          "label": "Grade",
+          "icon": "state",
+          "description": "A verifier, answer matcher, rubric or pairwise judge evaluates the submission.",
+          "input": "Submission and criteria",
+          "output": "Task score"
+        },
+        {
+          "label": "Aggregate",
+          "icon": "loop",
+          "description": "AA combines benchmark results using version-specific weights and scaling.",
+          "input": "Component scores",
+          "output": "Index score"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "Four equal categories in v5.1.1",
+      "intro": "Expand to see what the index emphasizes.",
+      "items": [
+        {
+          "label": "Knowledge work · 25%",
+          "description": "AA-Briefcase 15%, AutomationBench-AA 5%, GDP.pdf 5%."
+        },
+        {
+          "label": "Coding · 25%",
+          "description": "FrontierCode-AA 15%, Terminal-Bench 10%."
+        },
+        {
+          "label": "Science · 25%",
+          "description": "Terminal-Bench-Science 15%, FrontierPhysics 10%."
+        },
+        {
+          "label": "General · 25%",
+          "description": "AA-Omniscience 15%, HLE-Diamond 10%."
+        }
+      ]
+    },
+    {
+      "title": "Interpretation checks",
+      "items": [
+        {
+          "label": "Score type",
+          "description": "Elo, all-pass, rubric credit and pass@1 mean different things."
+        },
+        {
+          "label": "Setup",
+          "description": "Check model effort, harness, tools, time limits and version."
+        },
+        {
+          "label": "Deployment",
+          "description": "Validate on representative tasks, including failure cost and human review."
+        }
+      ]
+    }
+  ]
+}

@@ -9,3 +9,7 @@
 ## Collection guidance
 
 Check for material changes since the last successful weekly scan. Record the model/version, reasoning effort, benchmark/index version, date checked and relevant task-level scores. Compare matching settings; do not compare scores across different index versions as if directly equivalent. For cost and latency, record endpoint, workload, pricing assumptions and measurement window where available. Check primary model releases and papers for context. Treat aggregate rankings as a starting point, not proof of reliability on a specific production task. Report missing or inaccessible data rather than guessing.
+
+## Methodology deep dive
+
+[How AA benchmarks are designed and interpreted](../results/2027-01-01-artificial-analysis-benchmarks/result.md) explains the v5.1.1 components, scoring and limitations.

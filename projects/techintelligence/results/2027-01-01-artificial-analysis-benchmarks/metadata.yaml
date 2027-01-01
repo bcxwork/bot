@@ -1,0 +1,6 @@
+project: techintelligence
+task: artificial-analysis-benchmarks
+run_id: 2027-01-01-artificial-analysis-benchmarks
+created_date: 2027-01-01
+status: complete
+coverage: "AA v5.1.1 methodology, nine evaluations, scoring, inference metrics and limitations; no model reruns"
