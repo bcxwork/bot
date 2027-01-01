@@ -1,11 +1,12 @@
 # Tech Intelligence goals
 
 Status: active
-Last reviewed: 2026-12-31
+Last reviewed: 2027-01-01
 
 ## Outcomes
 
 - Stay ahead of consequential AI model, agent, evaluation and inference developments by checking every registered frontier lab's own blog each week. Track coverage and gaps.
+- Follow engineering publications, independent practitioners and Hacker News for practical evidence and early signals, verifying claims against original sources.
 - Track cloud-native infrastructure, Kubernetes, platforms, reliability, security and developer experience.
 - Identify plausible startup or consulting opportunities, especially those a technical team could validate cheaply.
 - Save reading time: rank by practical impact, not hype or headline count.
