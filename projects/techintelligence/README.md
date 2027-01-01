@@ -11,8 +11,13 @@ Deliver a weekly, high-signal technical briefing on AI, infrastructure and start
 
 - [Tech Intelligence](tasks/techintelligence.md): weekly research and briefing.
 
+## Sources
+
+Start with the [source index](context/sources.md) for the separate lab, engineering, documentation, researcher and discovery registers.
+
 ## Results
 
+- [Expanded collection, 2027-01-01](results/2027-01-01-techintelligence-source-expansion/result.md)
 - [Baseline, 2026-12-31](results/2026-12-31-techintelligence/result.md)
 
 Each run produces a new immutable result directory with result.md and metadata.yaml.
